@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">오늘의 이슈 정리 노트</a>
+    <p class="tagline">검색이 몰리는 이슈, 확인된 사실만 한눈에</p>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>© {{ site.time | date: "%Y" }} 오늘의 이슈 정리 노트 · 모든 글은 공식 발표와 주요 언론 보도를 바탕으로 정리합니다.</p>
+    <p><a href="/feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>

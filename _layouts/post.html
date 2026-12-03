@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if page.tags.size > 0 %} · {{ page.tags | join: " · " }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  <div class="body">
+{{ content }}
+  </div>
+</article>
+{% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
+<nav class="more">
+  <h2>최근 글</h2>
+  <ul>
+  {% for p in others limit: 5 %}
+    <li><a href="{{ p.url }}">{{ p.title }}</a> <span>{{ p.date | date: "%-m/%-d" }}</span></li>
+  {% endfor %}
+  </ul>
+</nav>
