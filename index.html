@@ -1,0 +1,16 @@
+---
+layout: default
+title: 오늘의 이슈 정리 노트
+---
+<ul class="list">
+{% for p in site.posts %}
+  <li>
+    <a href="{{ p.url }}">
+      {% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy" width="1200" height="675">{% endif %}
+      <span class="t">{{ p.title }}</span>
+      <span class="d">{{ p.date | date: "%Y년 %-m월 %-d일" }}</span>
+      {% if p.description %}<span class="x">{{ p.description }}</span>{% endif %}
+    </a>
+  </li>
+{% endfor %}
+</ul>

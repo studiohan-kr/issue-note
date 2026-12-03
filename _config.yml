@@ -1,0 +1,14 @@
+title: 오늘의 이슈 정리 노트
+description: 그날 검색이 몰리는 이슈를 공식 발표·주요 언론으로 확인해 한눈에 정리합니다.
+url: https://issue.studiohan.app
+baseurl: ""
+lang: ko_KR
+timezone: Asia/Seoul
+permalink: /:year/:month/:title.html
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+exclude: [README.md]
